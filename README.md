@@ -39,7 +39,9 @@ fonts/                     self-hosted Cormorant and Jost
 sirmina-*.jpg              product and ingredient photography
 ```
 
-To view it, download the repository and open `index.html` in a browser. The cart and checkout are placeholders here and run on Shopify in production.
+**[Browse the live preview →](https://abubakaraqeel.github.io/sirmina/)**
+
+The cart and checkout are placeholders here and run on Shopify in production.
 
 ---
 
